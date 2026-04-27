@@ -1,0 +1,348 @@
+{
+  "premiumShopping":"Your destination for premium shopping",
+  "highQuality":"High-Quality Products",
+  "discoverUniqueProducts":"Discover unique products with prices displayed in two currencies and secure payment options.",
+  "areYouReady":"Are you ready to start?",
+  "joinHappyCustomer":"Join thousands of happy customers and start shopping today",
+  "startNow":"Start Now",
+  "specialForYou":"Special for you",
+  "categories":"Categories",
+  "subcategory":"Sub Categories",
+  "all":"All",
+  "coffeSet":"Coffee sets",
+  "curtains":"Curtains",
+  "vacuumCleaner":"Vacuum cleaner",
+  "trustStart":"Your trust starts from the first",
+  "experience":"experience",
+  "shopThousand":"Shop thousands of products including home tools, electronics, and family essentials with high quality and fast delivery.",
+  "specialOffer":"Special Offer",
+  "discount":"30% Discount",
+  "wallBoards":"On All Wall Boards",
+  "searchProduct":"Search for a product...",
+  "recentSearch":"Recent Searches",
+  "airPump":"Air pump",
+  "suggestProduct":"Suggested Products",
+  "ShoppingCart":"Shopping Cart",
+  "recentlyView":"Recently Viewed",
+  "discountCode":"Discount Code",
+  "apply":"Apply",
+  "subTotal":"Subtotal",
+  "shipping":"Shipping",
+  "free":"Free",
+  "total":"Total",
+  "payNow":"Pay Now",
+  
+  "nextChoice":"Your next choices start from",
+  "here":"Here",
+  "withEasily":"Add What You Like and Continue Easily",
+  "exploreCategory":"Explore Categories",
+
+  "favorite":"Favorite",
+  "foundSomthing":"Haven’t Found Something You",
+  "loveYet":"Love Yet?",
+  "saveProduct":"Save the products you like and come back to them anytime easily.",
+  "addAll":"Add All To cart",
+  "color":"Color",
+  "quantity":"Quantity",
+  "size":"Size",
+  "description":"Description",
+  "similarProducts":"Similar Products",
+  "profile":"Profile",
+  "editProfile":"Edit Profile",
+
+  "logout":"Log Out",
+  "referralCode":"Your Referral Code",
+  "shareLink":"Share Link",
+  "earningOverview":"Earnings Overview",
+  "totalEarnings":"Total Earnings",
+  "thisMonth":"This Month",
+  "referrals":"Referrals",
+  "orders":"Orders",
+  "performance":"Performance",
+  "conversionRate":"Conversion Rate",
+  "target":"Target",
+  "referalLink":"My Referral Link",
+  "earningHistory":"Earnings History",
+  "referalAnalytics":"Referral Analytics",
+  "myOrder":"My Orders",
+  "paymentAddresspaymentAddress":"Payments & Addresses",
+  "setting":"Settings",
+  "referalLinks":"Referral Link",
+  "yourReferalCode":"Your Referal Code",
+  "referalCode":"Referal Code",
+  "innerSetting":"Inner Setting ",
+  "paymentSection":"Payment Section",
+  "customerCheckout":"Your customers can use this code at checkout",
+  "shareThisLink":"Share this link with your followers on social media",
+
+  "shareVia":"Share Via",
+  "linkAnalytics":"Link Analytics",
+  "clicks":"Clicks",
+  "conversion":"Conversion",
+  "rate":"Rate",
+
+
+  "availableBlnc":"Available Balance",
+  "paid":"Paid",
+  "Pending":"Pending",
+  "requestWithdraw":"Request Withdrawal",
+
+  "lastMonth":"Last Month",
+  "custom":"Custom",
+  "commisionRate":"Commision Rate",
+  "myOrders":"My Orders",
+  "choiceStart":"Your next choices start from",
+  "proceedEasily":"Add what you like and proceed easily",
+
+
+  "reOrder":"Reorder",
+  "review":"Review",
+
+  "deliveredSoon":"The order will be delivered soon",
+  "trackOrder":"Track Order",
+  "awaitingConfirmation":"Awaiting Confirmation",
+  "address":"Addresses",
+  "paymentMethod":"Payment Methods",
+
+  "edit":"Edit",
+  "delete":"Delete",
+  "addAddress":"Add New Address",
+
+
+
+
+  "notification":"Notifications",
+  "pushNotification":"Push Notifications",
+  "rcvViaMail":"Receive offers via email",
+  "privacySetting":"Privacy Settings",
+  "systemPermission":"System Permission",
+  "termsCondition":"Terms & Conditions",
+  "privacyPolicy":"Privacy Policy",
+  "aboutApp":"About the App",
+  "aboutShopijy":"About Shopijy",
+  "helpSupport":"Help & Support",
+  "version":"Version",
+
+
+  "location":"Location",
+  "accurateAddress":"To accurately determine the delivery address",
+  "camera":"Camera",
+  "photoProduct":"To take photos of products and reviews",
+  "storage":"Storage",
+  "savePhoto":"To save photos and files locally",
+  "modifyTime":"You can modify these permissions at any time from the system settings",
+
+
+  "contactOption":"Contact Options",
+  "contactEmail":"Contact Via Email",
+  "rateApp":"Rate the App",
+  "rateAppStore":"Rate us on AppStore",
+
+
+
+  "contactForm":"Contact Information",
+  "personalInfo":"Personal Information",
+  "fullName":"Full Name",
+  "enterName":"Enter full Name",
+  "emailAddress":"Email Address",
+  "subject":"Subject",
+  "writeSubject":"Write Subject",
+  "message":"Message",
+  "writeMsg":"Write your message",
+  "sendMsg":"Send Message",
+
+
+  "firstName":"First Name",
+  "lastName":"Last Name",
+  "phoneNumber":"Phone Number",
+  "saveChanges":"Save Changes",
+  "addNewAddress":"Add New Address",
+  "addAddresss":"Add Address",
+
+
+  "streetName":"Street Name",
+  "addStreet":"Add Street Name",
+  "floorName":"Floor Number",
+  "AddfloorName":"Add Floor Number",
+  "buildingName":"Building Number",
+  "AddbuildingName":"Add Building Name or Number",
+  "additionalInstruction":"Additional Instruction",
+  "addInstructionCourier":"Add Instruction for Courier",
+  "attatchPhoto":"Attach a photo of the building",
+  "clickUpload":"Click Here Upload",
+  "home":"Home",
+  "office":"Office",
+
+
+
+  "welcomeBack":"Welcome Back",
+  "loginContinue":"Login to Continue",
+  "password":"Password",
+  "regInfluencer":"Register as an Influencer",
+  "login":"Login",
+  "forgotPassword":"Forgot Password?",
+  "or":"Or",
+  "dontAccount":"Don't have an account?",
+  "registerNow":"Register Now",
+
+
+  "createAccount":"Create New Account",
+  "regNewAccount":"Register a new account to continue",
+  "confirmPassword":"Confirm Password",
+  "createAcc":"Create Account",
+  "alreadyAccount":"Already have an account?",
+  "writeNameHere":"Write your name here",
+  "forgotPass":"Forgot Password",
+  "resetPassword":"Enter your email and we will send you a link to reset your password",
+  "sendResetLink":"Send Resent Link",
+  "backtoLogin":"Back to Login",
+
+
+  "enterCode":"Enter Verification Code",
+  "verificationCode":"We send a verification code to",
+  "didntRcvCode":"Didn't Receive the code?",
+  "resend":"Resend",
+  "verifyCode":"Verify Code",
+
+
+
+  "newPassword":"New Password",
+  "strongPassword":"Choose a strong password to protect your account",
+  "enterNewPassword":"Enter new password",
+  "enterConfirmPassword":"Enter confirm password",
+  "passwordRequirment":"Password Requirements:",
+  "leastCharacter":"At least 8 characters",
+  "upperCase":"At least one uppercase letter",
+  "oneNumber":"At least one number",
+  "resetPasword":"Reset Password",
+
+  "influencerRegisteration":"Influencer Registeration",
+  "influencerRegisterationRequest":"Influencer Registeration Request",
+
+
+  "city":"City",
+  "enterCity":"Enter city name here",
+  "socialMedia":"Social Media Accounts",
+
+
+  "instagramLink":"Instagram Account Link",
+  "facebookLink":"Facebook Account Link",
+  "youtubeLink":"YouTube Channel Link",
+  "otherPlatform":"Other Platform (Optional)",
+  "audienceActivity":"Audience & Activity",
+  "followerCount":"Follower Count (Approximate)*",
+  "additionalDetails":"Additional Details",
+  "descriptionContent":"A brief description of your content and audience...",
+  "submitRequest":"Submit Request",
+
+
+  "thankyou":"Thank You!",
+  "teamReview":"Our team will review your information and contact you within 2-3 business days.",
+  "statusUnderReview":"Status: Under Review - We will contact you soon",
+  "continueHome":"Continue to Home Page",
+  "nextStep":"Next Steps",
+  "ourTeamWillCheck":"✓ Our team will review your request",
+  "verifySocialMedia":"✓ We will verify your social media accounts",
+  "emailNextStep":"✓ You will receive an email with the next steps",
+  "uponApproval":"✓ Upon approval, you will receive your unique referral code",
+
+
+
+  "selectPaymentMethod":"Select Payment Method",
+  "totalAmount":"Total Amount",
+  "shamCash":"Sham Cash (QR)",
+  "payeasily":"Pay easily using QR Code",
+  "transactionFee":"Transaction Fee",
+  "cashOnDel":"Cash On Delivery (COD)",
+  "codFee":"COD Fees",
+  "visaMaster":"Visa / Mastercard",
+  "applePay":"Apple Pay",
+  "fastSecure":"Fast & Secure Payment",
+  "proceedPayment":"Proceed to Payment",
+  "back":"Back",
+
+
+
+
+  "completePayment":"Complete Payment",
+  "scanQrSham":"Scan the QR code to pay via Sham Cash",
+  "orderNumber":"Order Number",
+  "delFee":"Delivery Fees",
+  "scanToPay":"Scan using Sham Cash to pay",
+  "paymentReference":"Payment Reference",
+  "referncePaymentNotes":"Include this reference in the payment notes.",
+  "haveCompletePayment":"I have completed the payment",
+
+
+
+  "paymentVerification":"Payment Verification",
+  "transactionId":"Transacation ID",
+  "shamCashreceipt":"Enter code from Sham Cash receipt",
+  "example":"Example",
+  "whreToFind":"Where to find it: ",
+  "rcvTransactionId":"payment in Sham Cash, you will receive a transaction ID. Copy it from the receipt and paste it here",
+  "verifyPayment":"Verify Payment",
+  "uploadRcpt":"Upload payment Receipt",
+  "backupVerification":"As a backup verification option (Optional)",
+  "chooseFile":"Choose File",
+  "enterTransacationId":"Enter transaction ID from Sham Cash",
+
+
+  "impNote":"Important Note: ",
+  "delIncludeCashonDel":"The 50,000 SYP delivery fee includes the Cash on Delivery service. You can cancel the order for free before it is shipped.",
+  "cashPaymentInst":"Cash Payment Instruction",
+  "confirmOrder":"Confirm order",
+
+
+  "orderValue":"Order Value",
+  "cardNo":"Card Number",
+  "addNewCard":"Add Card Number",
+  "informationProtected":"Your information is protected by 256-bit SSL encryption",
+  "acceptedcard":"Accepted Cards",
+
+
+  "completeScure":"Completely Secure: ",
+  "applePayProtected":"Your card details are protected by Apple Pay and will not be shared with the store",
+  "showAll":"Show All",
+  "teaCoffe":"Tea & Coffeset",
+  "coffeSets":"Coffe Set",
+  "vacuumCleaners":"Vacuum Cleaners",
+  "homeDecor":"Home Decor",
+  "addToCart":"Add to Cart",
+  "productDetail":"Product Details",
+  "add":"Add",
+  "promoCode":"Promo Code",
+  "yourCodeisCopied":"Your code is copied",
+  "continue":"Continue",
+  "congratulation":"Congratulation",
+  "orderPlaced":"Order Placed Successfully",
+  "promoApplied":"Promo code applied Successfully",
+  "pleaseEnterPromo":"Please Enter Promo code",
+
+  "category":"Category",
+  "search":"Search",
+  "account":"Account",
+  "paymentAddress":"Payment Address",
+
+  "aboutShopjy":"About Shopjy",
+  "helpAndSupport":"Help & Support",
+  "linkCopied":"Link copied to clipboard",
+  "fullAddress":"Full Address",
+  "orderDetail":"Order Detail",
+  "outForDel":"Out for Delivery",
+  "estimatedDel":"Estimated Delivery",
+  "courier":"Courier",
+  "editCartDetail":"Edit Card Detail",
+  "cardDetail":"Card Detail",
+  "addressSave":"Address Saved Successfully",
+  "ReelsScreen":"Reels",
+
+
+
+
+
+
+
+
+
+}
