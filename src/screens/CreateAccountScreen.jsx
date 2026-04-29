@@ -1,4 +1,4 @@
-import { StyleSheet,  TouchableOpacity, View } from 'react-native'
+import { StyleSheet, TouchableOpacity, View } from 'react-native'
 import React from 'react'
 import CustomScreenView from '../components/CustomScreenView'
 import ShadowWrapper from '../components/ShadowWrapper'
@@ -14,30 +14,27 @@ import { fonts } from '../constants/fonts'
 import HeaderBox from '../components/HeaderBox'
 
 
-const CreateAccountScreen = () => {
+const CreateAccountScreen = ({ navigation }) => {
     return (
         <CustomScreenView>
-             
-             <HeaderBox 
-             title={'createAcc'}
-             />
 
+            <HeaderBox
+                title={'createAcc'}
+            />
 
             <ShadowWrapper>
-                <CustomText style={{ fontSize: 22, textAlign: 'center', marginBottom: 5 }} semiBold>createAccount</CustomText>
-                <CustomText style={{ color: colors.black3, textAlign: 'center' }}>regNewAccount</CustomText>
+                <CustomText style={styles.title} semiBold>createAccount</CustomText>
+                <CustomText style={styles.subtitle}>regNewAccount</CustomText>
 
                 <BorderLine centerLine mv />
 
-                <CustomText bold xl style={{ marginBottom: 15 }}>personalInfo</CustomText>
-
+                <CustomText bold xl style={styles.sectionTitle}>personalInfo</CustomText>
 
                 <CustomInput
                     label={'fullName'}
                     placeholder={'writeNameHere'}
                     borderInput
-                    mail
-                    inputContainer={{ marginBottom: 20 }}
+                    user
                 />
 
                 <CustomInput
@@ -45,8 +42,6 @@ const CreateAccountScreen = () => {
                     placeholder={'email@gmail.com'}
                     borderInput
                     mail
-                    inputContainer={{ marginBottom: 20 }}
-
                 />
 
                 <CustomInput
@@ -54,10 +49,7 @@ const CreateAccountScreen = () => {
                     placeholder={'password'}
                     borderInput
                     eye
-                    inputContainer={{ marginBottom: 20 }}
-
                 />
-
 
                 <CustomInput
                     label={'confirmPassword'}
@@ -65,57 +57,51 @@ const CreateAccountScreen = () => {
                     borderInput
                     eye
                     inputContainer={{ marginBottom: 20 }}
-
                 />
-
 
                 <CustomButton
                     title={'createAcc'}
+                    onPress={() => navigation.navigate('PasswordResetScreen', {
+                        screenName: 'createAccount'
+                    })}
                 />
 
-
-                <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", marginVertical: 20 }}>
-                    <View style={{ width: '46%', height: 1, backgroundColor: colors.gray4 }} />
-                    <CustomText medium style={{ color: colors.secondary }}>or</CustomText>
-                    <View style={{ width: '46%', height: 1, backgroundColor: colors.gray4 }} />
+                <View style={styles.dividerRow}>
+                    <View style={styles.line} />
+                    <CustomText medium style={styles.orText}>or</CustomText>
+                    <View style={styles.line} />
                 </View>
 
-
-
-                <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between" }}>
-                    <TouchableOpacity style={{ width: "48%", backgroundColor: colors.gray25, borderWidth: 1, borderColor: colors.gray5, borderRadius: 10, padding: 8, justifyContent: "space-between", alignItems: "center" }}>
+                <View style={styles.socialRow}>
+                    <TouchableOpacity style={styles.socialBtn}>
                         <RemoteImage
                             uri={'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWIl8zC8WAMHi5JVmKUb3YVvZd5gvoCdy-NQ&s'}
-                            style={{ width: 30, height: 30 }}
+                            style={styles.socialImage}
                             resizeMode='contain'
                         />
                     </TouchableOpacity>
-                    <TouchableOpacity style={{ width: "48%", backgroundColor: colors.gray25, borderWidth: 1, borderColor: colors.gray5, borderRadius: 10, padding: 8, justifyContent: "space-between", alignItems: "center" }}>
+
+                    <TouchableOpacity style={styles.socialBtn}>
                         <SimpleLineIcons name={'social-facebook'} size={30} color={colors.blue} />
                     </TouchableOpacity>
                 </View>
 
-
                 <CustomButton
                     leftIcon={<FontAwesome5 name={'chess-queen'} size={20} color={colors.purple} />}
-                    style={{ backgroundColor: colors.purple2, height: 50, marginTop: 20, marginBottom: 30 }}
+                    style={styles.influencerBtn}
                     title={'regInfluencer'}
-                    textStyle={{ fontFamily: fonts.semiBold, fontSize: 16, color: colors.purple }}
+                    textStyle={styles.influencerText}
+                    onPress={() => navigation.navigate('InfluencerRegisterationScreen')}
                 />
 
-
-                <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 5 }}>
+                <View style={styles.bottomRow}>
                     <CustomText medium>alreadyAccount</CustomText>
-                    <TouchableOpacity>
-                        <CustomText medium style={{ color: colors.secondary }}>login</CustomText>
+                    <TouchableOpacity onPress={() => navigation.goBack()}>
+                        <CustomText medium style={styles.loginText}>login</CustomText>
                     </TouchableOpacity>
                 </View>
 
-
-
             </ShadowWrapper>
-
-
 
         </CustomScreenView>
     )
@@ -123,5 +109,70 @@ const CreateAccountScreen = () => {
 
 export default CreateAccountScreen
 
-const styles = StyleSheet.create({})
-
+const styles = StyleSheet.create({
+    title: {
+        fontSize: 22,
+        textAlign: 'center',
+        marginBottom: 5
+    },
+    subtitle: {
+        color: colors.black3,
+        textAlign: 'center'
+    },
+    sectionTitle: {
+        marginBottom: 15
+    },
+    dividerRow: {
+        flexDirection: "row",
+        alignItems: "center",
+        justifyContent: "space-between",
+        marginVertical: 20
+    },
+    line: {
+        width: '46%',
+        height: 1,
+        backgroundColor: colors.gray4
+    },
+    orText: {
+        color: colors.secondary
+    },
+    socialRow: {
+        flexDirection: "row",
+        alignItems: "center",
+        justifyContent: "space-between"
+    },
+    socialBtn: {
+        width: "48%",
+        backgroundColor: colors.gray25,
+        borderWidth: 1,
+        borderColor: colors.gray5,
+        borderRadius: 10,
+        padding: 8,
+        justifyContent: "space-between",
+        alignItems: "center"
+    },
+    socialImage: {
+        width: 30,
+        height: 30
+    },
+    influencerBtn: {
+        backgroundColor: colors.purple2,
+        height: 50,
+        marginTop: 20,
+        marginBottom: 30
+    },
+    influencerText: {
+        fontFamily: fonts.semiBold,
+        fontSize: 16,
+        color: colors.purple
+    },
+    bottomRow: {
+        flexDirection: "row",
+        alignItems: "center",
+        justifyContent: "center",
+        gap: 5
+    },
+    loginText: {
+        color: colors.secondary
+    }
+})

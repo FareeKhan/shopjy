@@ -9,6 +9,7 @@ import CategoriesSection from '../components/CategoriesSection'
 import SubCategories from '../components/SubCategories'
 import ProductCardData from '../components/ProductCardData'
 import AdverismentCard from '../components/AdverismentCard'
+import StatusHeader from '../components/StatusHeader'
 import i18next from 'i18next'
 import { colors } from '../constants/color'
 import { kitchenProducts, width } from '../constants/data'
@@ -31,6 +32,12 @@ const HomeScreen = ({ route }) => {
 
             {
                 isHomeScreen &&
+                <StatusHeader />
+
+            }
+
+            {
+                isHomeScreen &&
                 <>
                     <TitleWithChangeColor
                         title={'trustStart'}
@@ -40,11 +47,8 @@ const HomeScreen = ({ route }) => {
                         style={{ width: "80%" }}
                         subTitleStyle={{ width: "80%", alignSelf: 'center' }}
                     />
-
-
                 </>
             }
-
 
             {
                 isCategoryScreen &&
@@ -52,7 +56,6 @@ const HomeScreen = ({ route }) => {
                     title={'specialForYou'}
                 />
             }
-
 
             <CustomCarousel />
 
@@ -66,7 +69,6 @@ const HomeScreen = ({ route }) => {
                 selectedCategory={selectedCategory}
             />
 
-
             {
                 isHomeScreen &&
                 <AdverismentCard
@@ -75,7 +77,6 @@ const HomeScreen = ({ route }) => {
                     subTitle={'wallBoards'}
                 />
             }
-
 
             {
                 isCategoryScreen &&

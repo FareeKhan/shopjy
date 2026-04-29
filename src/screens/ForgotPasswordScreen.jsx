@@ -10,13 +10,12 @@ import CustomInput from '../components/CustomInput'
 import CustomButton from '../components/CustomButton'
 import { height } from '../constants/data'
 
-const ForgotPasswordScreen = () => {
+const ForgotPasswordScreen = ({navigation}) => {
     return (
         <CustomScreenView>
             <HeaderBox
                 title={'forgotPass'}
             />
-
 
             <ShadowWrapper>
                 <View style={{ alignItems: "center", gap: 10 }}>
@@ -41,12 +40,13 @@ const ForgotPasswordScreen = () => {
                     title={'sendResetLink'}
                     style={{ height: 50 }}
                     textStyle={{ fontSize: 16 }}
+                    onPress={()=>navigation.navigate('OTPScreen')}
                 />
             </ShadowWrapper>
 
-            <TouchableOpacity style={{marginTop:15,alignItems:"center"}}>
+            {/* <TouchableOpacity style={{marginTop:15,alignItems:"center"}}>
                 <CustomText medium style={{color:colors.secondary}}>backtoLogin</CustomText>
-            </TouchableOpacity>
+            </TouchableOpacity> */}
         </CustomScreenView>
     )
 }

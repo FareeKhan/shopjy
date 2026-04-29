@@ -14,9 +14,6 @@ import Feather from 'react-native-vector-icons/Feather'
 import CustomButton from '../components/CustomButton'
 
 
-//   "influencerRegisteration":"Influencer Registeration",
-//   "influencerRegisterationRequest":"Influencer Registeration Request",
-
 const InfluencerRegisterationScreen = () => {
     return (
         <CustomScreenView>

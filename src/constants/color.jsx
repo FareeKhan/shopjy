@@ -54,6 +54,7 @@ export const colors = {
   gray26: '#4A5565',
   gray27: '#364153',
   gray28: '#F9FAFB',
+  gray29: '#D1D5DB',
 
 
   lightPink: "#FAFAFA",
@@ -76,6 +77,9 @@ export const colors = {
 
   green: "#228B22",
   green1: "#009966",
+  green2: "#ECFDF5",
+
+
   blue: "#155DFC",
   blue1: "#2B7FFF",
   blue4: "#BEDBFF",

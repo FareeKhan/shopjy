@@ -62,8 +62,10 @@ const AccountScreen = ({ navigation }) => {
             navigation.navigate('MyOrdersScreen')
         } else if (name == 'paymentAddress') {
             navigation.navigate('PaymentAddress')
-        } else {
+        } else if (name == 'setting') {
             navigation.navigate('SettingScreen')
+        } else {
+            navigation.navigate('FavoriteScreen')
         }
     }
 
@@ -87,12 +89,12 @@ const AccountScreen = ({ navigation }) => {
 
             if (result.action === Share.sharedAction) {
                 if (result.activityType) {
-              
+
                 } else {
                     // Shared
                     Alert.alert('Success', 'Link shared successfully!');
                 }
-            } 
+            }
         } catch (error) {
             Alert.alert('Error', error.message);
         }
@@ -153,6 +155,7 @@ const AccountScreen = ({ navigation }) => {
                 numColumns={2}
                 contentContainerStyle={styles.gridContainer}
                 columnWrapperStyle={styles.gridRow}
+                scrollEnabled={false}
             />
 
             <BorderLine centerLine style={{ marginTop: 30 }} />
@@ -162,13 +165,15 @@ const AccountScreen = ({ navigation }) => {
                 keyExtractor={(item, index) => index.toString()}
                 renderItem={renderReferalData}
                 contentContainerStyle={styles.referralList}
+                scrollEnabled={false}
+
             />
 
             {
                 orderButton?.map((item, index) => (
                     <TouchableOpacity onPress={() => handleMainNavigation(item?.name)} key={index} style={styles.orderItem}>
                         <View style={styles.orderIcon}>
-                            <Feather name={'package'} size={20} color={colors.green} />
+                            <Feather name={item?.icon} size={20} color={colors.green} />
                         </View>
 
                         <CustomText xl semiBold>{item?.name}</CustomText>
@@ -188,6 +193,7 @@ const AccountScreen = ({ navigation }) => {
                 title={'logout'}
                 style={styles.logoutBtn}
                 textStyle={styles.logoutText}
+                onPress={() => navigation.navigate('LoginScreen')}
             />
         </CustomScreenView>
     )

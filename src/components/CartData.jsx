@@ -7,23 +7,24 @@ import { fonts } from '../constants/fonts'
 import { colors } from '../constants/color'
 import Feather from 'react-native-vector-icons/Feather'
 import Ionicons from 'react-native-vector-icons/Ionicons'
-import { useDispatch } from 'react-redux'
-import { decrementQuanity, incrementQuanity, removeCartProduct } from '../redux/reducers/CartProduct'
+import FontAwesome from 'react-native-vector-icons/FontAwesome'
+import { useDispatch, useSelector } from 'react-redux'
+import { decrementQuanity, incrementQuanity, productToCart, removeCartProduct } from '../redux/reducers/CartProduct'
 import EmptyData from './EmptyData'
 import ShadowWrapper from './ShadowWrapper'
+import { addToFavorites } from '../redux/reducers/AddFavorite'
 
-const CartData = ({ data, removeCounter = true }) => {
+const CartData = ({ data, removeCounter = true, isFavorite }) => {
 
     const dispatch = useDispatch()
 
-
+    console.log('datadata', data)
     const handleDecrement = (id) => {
         dispatch(decrementQuanity(id))
     }
 
     const handleIncrement = (id) => {
         dispatch(incrementQuanity(id))
-
     }
 
     const handleDelete = (id) => {
@@ -32,9 +33,32 @@ const CartData = ({ data, removeCounter = true }) => {
     }
 
 
+    const handleFavorite = (item) => {
+        dispatch(addToFavorites(item))
+    }
+
+    const handleCart = (item) => {
+
+        const { id, title, image, price, discountPrice, usdEquivalent, description } = item
+        dispatch(productToCart({
+            id,
+            title,
+            image,
+            price,
+            discountPrice,
+            color: 'red',
+            size: 'M',
+            usdEquivalent,
+            quantity: 1,
+            description
+        }))
+        navigation.navigate('MyCartScreen')
+    }
 
 
     const renderItem = ({ item, index }) => {
+        // const isFavorite = favoriteItems?.some((i) => i?.id == item?.id)
+
         return (
             <View style={styles.container}>
                 <RemoteImage
@@ -74,13 +98,31 @@ const CartData = ({ data, removeCounter = true }) => {
                 {
                     removeCounter &&
                     <View style={styles.rightActions}>
+
+
                         <TouchableOpacity style={styles.deleteBtn} onPress={() => handleDelete(item?.id)}>
                             <Ionicons name={'trash-outline'} size={20} color={colors.red} />
                         </TouchableOpacity>
 
-                        {/* <TouchableOpacity style={styles.cartBtn}>
-                        <Ionicons name={'cart-outline'} size={20} color={colors.white} />
-                    </TouchableOpacity> */}
+
+                    </View>
+                }
+
+                {
+                    isFavorite &&
+                    <View style={styles.rightActions}>
+
+                        <TouchableOpacity style={styles.cartBtn} onPress={() => handleFavorite(item)}>
+                            <FontAwesome
+                                name={'heart'}
+                                size={15}
+                                color={colors.red}
+                            />
+                        </TouchableOpacity>
+
+                        <TouchableOpacity style={styles.cartBtn} onPress={() => handleCart(item)}>
+                            <Ionicons name={'cart-outline'} size={20} color={colors.white} />
+                        </TouchableOpacity>
                     </View>
                 }
 

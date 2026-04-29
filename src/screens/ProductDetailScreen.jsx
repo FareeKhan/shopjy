@@ -3,7 +3,7 @@ import React, { useState } from 'react'
 import HeaderBox from '../components/HeaderBox'
 import CustomScreenView from '../components/CustomScreenView'
 import SliderProductImage from '../components/SliderProductImage'
-import { colorArray, height, kitchenProducts, sizeArray, width } from '../constants/data'
+import { kitchenProducts, } from '../constants/data'
 import CustomText from '../components/CustomText'
 import StarRating from 'react-native-star-rating-widget';
 import PriceSymbol from '../components/PriceSymbol'
@@ -31,10 +31,7 @@ const ProductDetailScreen = ({navigation, route }) => {
     const [selectedSize, setSelectedSize] = useState('')
     const [counter, setCounter] = useState(1)
 
-
-
     const handleCart = () => {
-
         const { id, title, image, price, discountPrice, usdEquivalent,description} = productData
         dispatch(productToCart({
             id,

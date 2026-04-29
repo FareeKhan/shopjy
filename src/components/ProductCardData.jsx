@@ -11,10 +11,28 @@ import { fonts } from '../constants/fonts'
 import { colors } from '../constants/color'
 import FontAwesome from 'react-native-vector-icons/FontAwesome'
 import { useNavigation } from '@react-navigation/native'
+import { useDispatch, useSelector } from 'react-redux'
+import { addToFavorites } from '../redux/reducers/AddFavorite'
 
 const ProductCardData = ({ data }) => {
     const navigation = useNavigation()
+    const favoriteItems = useSelector((state) => state?.favorite?.favorites)
+
+    const dispatch = useDispatch()
+
+
+    const handleFavorite = (item) => {
+        const dataFav = {
+            ...item,
+            quantity:1
+        }
+        dispatch(addToFavorites(dataFav))
+    }
+
+
     const renderItem = ({ item, index }) => {
+    const isFavorite = favoriteItems?.some((i) => i?.id == item?.id)
+
         return (
             <TouchableOpacity style={styles.cardWrapper} activeOpacity={0.7} onPress={() => navigation.navigate('ProductDetailScreen', {
                 productData: item
@@ -25,14 +43,16 @@ const ProductCardData = ({ data }) => {
                 />
 
                 <View style={styles.topRow}>
-                    <TouchableOpacity style={[
+                    <TouchableOpacity 
+                    onPress={() => handleFavorite(item)}
+                    style={[
                         styles.heartBtn,
-                        { backgroundColor: item?.isFavorite ? colors.black : colors.white }
+                        { backgroundColor: isFavorite ? colors.black : colors.white }
                     ]}>
                         <FontAwesome
-                            name={item?.isFavorite ? 'heart' : 'heart-o'}
+                            name={isFavorite ? 'heart' : 'heart-o'}
                             size={15}
-                            color={item?.isFavorite ? colors.secondary : colors.gray20}
+                            color={isFavorite ? colors.secondary : colors.gray20}
                         />
                     </TouchableOpacity>
 

@@ -1,4 +1,4 @@
-import { StyleSheet, Text, TouchableOpacity, View } from 'react-native'
+import { StyleSheet, TouchableOpacity, View } from 'react-native'
 import React from 'react'
 import CustomScreenView from '../components/CustomScreenView'
 import ShadowWrapper from '../components/ShadowWrapper'
@@ -8,31 +8,27 @@ import BorderLine from '../components/BorderLine'
 import CustomInput from '../components/CustomInput'
 import CustomButton from '../components/CustomButton'
 import RemoteImage from '../components/RemoteImage'
-import { height, width } from '../constants/data'
 import SimpleLineIcons from 'react-native-vector-icons/SimpleLineIcons'
 import FontAwesome5 from 'react-native-vector-icons/FontAwesome5'
 import { fonts } from '../constants/fonts'
 import BottomSocialIcon from '../components/BottomSocialIcon'
-import SwitchWithText from '../components/SwitchWithText'
 
-const LoginScreen = () => {
+const LoginScreen = ({ navigation }) => {
     return (
         <CustomScreenView>
             <ShadowWrapper>
-                <CustomText style={{ fontSize: 22, textAlign: 'center', marginBottom: 5 }} semiBold>welcomeBack</CustomText>
-                <CustomText style={{ color: colors.black3, textAlign: 'center' }}>loginContinue</CustomText>
+                <CustomText style={styles.title} semiBold>welcomeBack</CustomText>
+                <CustomText style={styles.subtitle}>loginContinue</CustomText>
 
                 <BorderLine centerLine mv />
-             
-                    <CustomText bold xl style={{marginBottom:15 }}>personalInfo</CustomText>
 
+                <CustomText bold xl style={styles.sectionTitle}>personalInfo</CustomText>
 
                 <CustomInput
                     placeholder={'email@gmail.com'}
                     label={'emailAddress'}
                     borderInput
                     mail
-                    inputContainer={{ marginBottom: 20 }}
                 />
 
                 <CustomInput
@@ -40,62 +36,59 @@ const LoginScreen = () => {
                     label={'password'}
                     borderInput
                     eye
-
+                    secureTextEntry
                 />
 
-                <TouchableOpacity style={{ marginVertical: 15 }}>
-                    <CustomText medium style={{ color: colors.secondary }}>forgotPassword</CustomText>
+                <TouchableOpacity      onPress={() => navigation.navigate('ForgotPasswordScreen')} style={styles.forgotBtn}>
+                    <CustomText medium style={styles.forgotText}>forgotPassword</CustomText>
                 </TouchableOpacity>
-
 
                 <CustomButton
                     title={'login'}
+                    onPress={() => navigation.navigate('BottomTabNavigation')}
                 />
 
-
-                <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", marginVertical: 20 }}>
-                    <View style={{ width: '46%', height: 1, backgroundColor: colors.gray4 }} />
-                    <CustomText medium style={{ color: colors.secondary }}>or</CustomText>
-                    <View style={{ width: '46%', height: 1, backgroundColor: colors.gray4 }} />
+                <View style={styles.dividerRow}>
+                    <View style={styles.line} />
+                    <CustomText medium style={styles.orText}>or</CustomText>
+                    <View style={styles.line} />
                 </View>
 
-
-
-                <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between" }}>
-                    <TouchableOpacity style={{ width: "48%",backgroundColor:colors.gray25, borderWidth: 1, borderColor: colors.gray5, borderRadius: 10, padding: 8, justifyContent: "space-between", alignItems: "center" }}>
+                <View style={styles.socialRow}>
+                    <TouchableOpacity style={styles.socialBtn}>
                         <RemoteImage
                             uri={'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWIl8zC8WAMHi5JVmKUb3YVvZd5gvoCdy-NQ&s'}
-                            style={{ width: 30, height: 30 }}
+                            style={styles.socialImage}
                             resizeMode='contain'
                         />
                     </TouchableOpacity>
-                    <TouchableOpacity style={{ width: "48%", backgroundColor:colors.gray25,borderWidth: 1, borderColor: colors.gray5, borderRadius: 10, padding: 8, justifyContent: "space-between", alignItems: "center" }}>
-                       <SimpleLineIcons name={'social-facebook'} size={30} color={colors.blue} />
+
+                    <TouchableOpacity style={styles.socialBtn}>
+                        <SimpleLineIcons name={'social-facebook'} size={30} color={colors.blue} />
                     </TouchableOpacity>
                 </View>
 
-
-                <CustomButton 
-                leftIcon={<FontAwesome5 name={'chess-queen'} size={20} color={colors.purple}  />}
-                style={{backgroundColor:colors.purple2,height:50,marginTop:20,marginBottom:30}}
-                title={'regInfluencer'}
-                textStyle={{fontFamily:fonts.semiBold,fontSize:16,color:colors.purple}}
+                <CustomButton
+                    leftIcon={<FontAwesome5 name={'chess-queen'} size={20} color={colors.purple} />}
+                    style={styles.influencerBtn}
+                    title={'regInfluencer'}
+                    textStyle={styles.influencerText}
+                    onPress={() => navigation.navigate('InfluencerRegisterationScreen')}
                 />
 
-
-                <View style={{flexDirection:"row",alignItems:"center",justifyContent:"center",gap:5}}>
+                <View style={styles.bottomRow}>
                     <CustomText medium>dontAccount</CustomText>
-                    <CustomText medium style={{color:colors.secondary}}>registerNow</CustomText>
+                    <TouchableOpacity onPress={() => navigation.navigate('CreateAccountScreen')}>
+                        <CustomText medium style={styles.registerText}>registerNow</CustomText>
+                    </TouchableOpacity>
                 </View>
-
-
 
             </ShadowWrapper>
 
-                <BottomSocialIcon 
-                 showCopyrightText={false}
-                 mt
-                />
+            <BottomSocialIcon
+                showCopyrightText={false}
+                mt
+            />
 
         </CustomScreenView>
     )
@@ -103,14 +96,74 @@ const LoginScreen = () => {
 
 export default LoginScreen
 
-const styles = StyleSheet.create({})
-
-//   "welcomeBack":"Welcome Back",
-//   "loginContinue":"Login to Continue",
-//   "password":"Password",
-//   "regInfluencer":"Register as an Influencer",
-//   "login":"Login",
-//   "forgotPassword":"Forgot Password?",
-//   "or":"Or",
-//   "dontAccount":"Don't have an account?",
-//   "registerNow":"Register Now",
+const styles = StyleSheet.create({
+    title: {
+        fontSize: 22,
+        textAlign: 'center',
+        marginBottom: 5
+    },
+    subtitle: {
+        color: colors.black3,
+        textAlign: 'center'
+    },
+    sectionTitle: {},
+    forgotBtn: {
+        marginVertical: 15
+    },
+    forgotText: {
+        color: colors.secondary
+    },
+    dividerRow: {
+        flexDirection: "row",
+        alignItems: "center",
+        justifyContent: "space-between",
+        marginVertical: 20
+    },
+    line: {
+        width: '46%',
+        height: 1,
+        backgroundColor: colors.gray4
+    },
+    orText: {
+        color: colors.secondary
+    },
+    socialRow: {
+        flexDirection: "row",
+        alignItems: "center",
+        justifyContent: "space-between"
+    },
+    socialBtn: {
+        width: "48%",
+        backgroundColor: colors.gray25,
+        borderWidth: 1,
+        borderColor: colors.gray5,
+        borderRadius: 10,
+        padding: 8,
+        justifyContent: "space-between",
+        alignItems: "center"
+    },
+    socialImage: {
+        width: 30,
+        height: 30
+    },
+    influencerBtn: {
+        backgroundColor: colors.purple2,
+        height: 50,
+        marginTop: 20,
+        marginBottom: 30
+    },
+    influencerText: {
+        fontFamily: fonts.semiBold,
+        fontSize: 16,
+        color: colors.purple
+    },
+    bottomRow: {
+        flexDirection: "row",
+        alignItems: "center",
+        justifyContent: "center",
+        gap: 5
+    },
+    registerText: {
+        color: colors.secondary
+    }
+})

@@ -18,13 +18,15 @@ const CartProduct = createSlice({
             } else {
                 state.cart.push({
                     ...data,
-                    quantity: 1
+                    // quantity: 1
                 })
             }
         },
         incrementQuanity: (state, action) => {
             const id = action.payload
             const existingProduct = state.cart.find((item) => item.id == id)
+            console.log('existingProductexistingProduct', existingProduct)
+
             existingProduct.quantity += 1
         },
         decrementQuanity: (state, action) => {
@@ -41,7 +43,7 @@ const CartProduct = createSlice({
                 state.cart.splice(index, 1)
             }
         },
-        emptyCart:(state, action)  => {
+        emptyCart: (state, action) => {
             state.cart = []
         }
     },

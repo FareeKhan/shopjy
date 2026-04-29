@@ -9,8 +9,13 @@ import { colors } from '../constants/color'
 import CartData from '../components/CartData'
 import CustomButton from '../components/CustomButton'
 import BorderLine from '../components/BorderLine'
+import { useDispatch, useSelector } from 'react-redux'
+import { addToFavorites } from '../redux/reducers/AddFavorite'
 
-const FavoriteScreen = () => {
+const FavoriteScreen = ({navigation}) => {
+    const favoriteItems = useSelector((state) => state?.favorite?.favorites)
+
+
     return (
         <View style={{ flex: 1 }}>
             <CustomScreenView>
@@ -19,49 +24,40 @@ const FavoriteScreen = () => {
                     share
                 />
 
-                <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", marginVertical: 20 }}>
-                    <CustomText xxl medium>ShoppingCart</CustomText>
-                    <View style={{ paddingHorizontal: 12, paddingVertical: 2, backgroundColor: colors.secondary, borderRadius: 10 }}>
-                        <CustomText s medium>3</CustomText>
-                    </View>
-                </View>
+                {
+                    favoriteItems?.length > 0 ?
+                        <CartData
+                            data={favoriteItems}
+                            isFavorite
+                            removeCounter={false}
+                        />
 
+                        :
 
-                <CartData
-                    data={kitchenProducts?.slice(0, 3)}
-                />
+                        <EmptyData
+                            imagePath={require('../assets/images/emptyHeart.png')}
+                            title={'foundSomthing'}
+                            colorText={'loveYet'}
+                            subTitle={'saveProduct'}
+                            style={{ width: "90%" }}
+                            button
+                            onPress={()=>navigation.navigate('BottomTabNavigation')}
+                            containerStyle={{ marginTop: height / 10 }}
+                        />
+                }
 
+                {
+                    favoriteItems?.length > 0 &&
 
-                <CustomButton
-                    title={'addAll'}
-                    arrow
-                    style={{ width: "90%", borderRadius: 50, height: 50, alignSelf: "center" }}
-                />
+                    <CustomButton
+                        title={'addAll'}
+                        arrow
+                        style={{ width: "90%", borderRadius: 50, height: 50, alignSelf: "center" }}
+                    />
+                }
+
 
             </CustomScreenView>
-            <BorderLine centerLine />
-
-            <View style={{ height: 80, marginTop: 20 }}>
-
-                <CustomButton
-                    title={'addAll'}
-                    arrow
-                    style={{ width: "90%", borderRadius: 50, height: 50, alignSelf: "center" }}
-                />
-            </View>
-
-
-
-            {/* <EmptyData
-                imagePath={require('../assets/images/emptyHeart.png')}
-                title={'foundSomthing'}
-                colorText={'loveYet'}
-                subTitle={'saveProduct'}
-                style={{ width: "90%" }}
-                button
-                containerStyle={{ marginTop: height / 10 }}
-            /> */}
-
         </View>
     )
 }

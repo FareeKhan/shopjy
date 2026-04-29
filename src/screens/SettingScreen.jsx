@@ -17,6 +17,7 @@ import SimpleLineIcons from 'react-native-vector-icons/SimpleLineIcons'
 
 const SettingScreen = ({ navigation }) => {
     const [isPushNotification, setIsPushNotification] = useState(false);
+    const [isEmailEnable, setIsEmailEnable] = useState(false);
 
     return (
         <CustomScreenView>
@@ -39,8 +40,8 @@ const SettingScreen = ({ navigation }) => {
                 />
 
                 <SwitchWithText
-                    setIsEnabled={setIsPushNotification}
-                    isEnabled={isPushNotification}
+                    setIsEnabled={setIsEmailEnable}
+                    isEnabled={isEmailEnable}
                     switchTitle={'rcvViaMail'}
                     mb
                     icon={<MaterialIcons name={'forward-to-inbox'} size={15} color={colors.secondary} />}

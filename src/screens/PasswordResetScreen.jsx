@@ -1,5 +1,5 @@
 import { I18nManager, StyleSheet, Text, TouchableOpacity, View } from 'react-native'
-import React from 'react'
+import React, { useEffect, useState } from 'react'
 import CustomScreenView from '../components/CustomScreenView'
 import HeaderBox from '../components/HeaderBox'
 import ShadowWrapper from '../components/ShadowWrapper'
@@ -9,19 +9,38 @@ import CustomButton from '../components/CustomButton'
 import { colors } from '../constants/color'
 import CustomInput from '../components/CustomInput'
 
+const PasswordResetScreen = ({navigation,route}) => {
 
-//   "newPassword":"New Password",
-//   "strongPassword":"Choose a strong password to protect your account",
-//   "enterNewPassword":"Enter new password",
-//   "enterConfirmPassword":"Enter confirm password",
-//   "passwordRequirment":"Password Requirements:",
-//   "leastCharacter":"At least 8 characters",
-//   "upperCase":"At least one uppercase letter",
-//   "oneNumber":"At least one number",
+    const {screenName} = route?.params || ''
+
+    const [password, setPassword] = useState('')
+    const [confirmPassword, setConfirmPassword] = useState('')
+    const [isPasswordStrong, setIsPasswordStrong] = useState('')
+
+    useEffect(() => {
+        if (password?.length > 8) {
+            setIsPasswordStrong('strong');
+        } else if (password?.length > 5) {
+            setIsPasswordStrong('medium');
+        } else {
+            setIsPasswordStrong('weak');
+        }
+    }, [password]);
 
 
+    const getStrengthConfig = (strength) => {
+  switch (strength) {
+    case 'strong':
+      return { width: '100%', color: 'green' };
+    case 'medium':
+      return { width: '60%', color: 'orange' };
+    default:
+      return { width: '30%', color: 'red' };
+  }
+};
 
-const PasswordResetScreen = () => {
+const { width, color } = getStrengthConfig(isPasswordStrong);
+
     return (
         <CustomScreenView>
             <HeaderBox
@@ -33,7 +52,7 @@ const PasswordResetScreen = () => {
                         <Feather name={'lock'} size={55} color={colors.purple} />
                     </View>
                     <CustomText style={styles.title} bold>newPassword</CustomText>
-                    <CustomText style={styles.subtitle} xs light>Choose a strong password to protect your account</CustomText>
+                    <CustomText style={styles.subtitle} xs light>chooseStrongPass</CustomText>
                 </View>
 
 
@@ -43,7 +62,15 @@ const PasswordResetScreen = () => {
                     placeholder={'enterNewPassword'}
                     eye
                     borderInput
+                    value={password}
+                    onChangeText={setPassword}
                 />
+                <View>
+                    <View style={{ height: 7, borderRadius: 10, backgroundColor: colors.gray, marginTop: 10 }}>
+                        <View style={{ height: "100%", backgroundColor:color , width:width, borderRadius: 10 }} />
+                    </View>
+                    <CustomText style={{ color: color, textAlign: "right", marginTop: 5 ,textTransform:"capitalize"}} l semiBold>{isPasswordStrong}</CustomText>
+                </View>
 
 
                 <CustomInput
@@ -52,31 +79,34 @@ const PasswordResetScreen = () => {
                     eye
                     borderInput
                     security
+                    value={confirmPassword}
+                    onChangeText={setConfirmPassword}
                 />
 
 
 
-                <View style={{ borderWidth: 1, borderColor: colors.purple3,borderRadius:20,padding:15,backgroundColor:colors.purple4,marginTop:15,marginBottom:30 }}>
-                    <CustomText style={{marginBottom:15}}>passwordRequirment</CustomText>
+                <View style={{ borderWidth: 1, borderColor: colors.purple3, borderRadius: 20, padding: 15, backgroundColor: colors.purple4, marginTop: 15, marginBottom: 30 }}>
+                    <CustomText style={{ marginBottom: 15 }}>passwordRequirment</CustomText>
                     <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
                         <Feather name={'check-circle'} size={18} color={colors.green} />
-                        <CustomText medium s style={{color:colors.gray27}}>leastCharacter</CustomText>
+                        <CustomText medium s style={{ color: colors.gray27 }}>leastCharacter</CustomText>
                     </View>
-                    <View style={{ flexDirection: "row", alignItems: "center", gap: 8,marginVertical:9 }}>
+                    <View style={{ flexDirection: "row", alignItems: "center", gap: 8, marginVertical: 9 }}>
                         <Feather name={'check-circle'} size={18} color={colors.green} />
-                        <CustomText medium s style={{color:colors.gray27}}>upperCase</CustomText>
+                        <CustomText medium s style={{ color: colors.gray27 }}>upperCase</CustomText>
                     </View>
                     <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
                         <Feather name={'check-circle'} size={18} color={colors.green} />
-                        <CustomText medium s style={{color:colors.gray27}}>oneNumber</CustomText>
+                        <CustomText medium s style={{ color: colors.gray27 }}>oneNumber</CustomText>
                     </View>
                 </View>
 
 
                 <CustomButton
-                    title={'resetPasword'}
+                    title={screenName =='createAccount' ? 'confirm' : 'resetPasword'}
                     style={styles.button}
                     textStyle={styles.buttonText}
+                    onPress={()=>navigation.navigate('BottomTabNavigation')}
                 />
             </ShadowWrapper>
         </CustomScreenView>

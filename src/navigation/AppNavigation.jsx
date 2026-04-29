@@ -1,4 +1,4 @@
-import { StyleSheet, Text, View } from 'react-native'
+import { StyleSheet, Text, TouchableOpacity, View } from 'react-native'
 import React from 'react'
 
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
@@ -30,47 +30,91 @@ import OrderDetailScreen from '../screens/OrderDetailScreen';
 import AddNewDebitCard from '../screens/AddNewDebitCard';
 import EditProfileScreen from '../screens/EditProfileScreen';
 import ReelsScreen from '../screens/ReelsScreen';
-const Stack = createNativeStackNavigator();
+import FavoriteScreen from '../screens/FavoriteScreen';
+import OnBoardingScreen from '../screens/OnBoardingScreen';
+import LoginScreen from '../screens/LoginScreen';
+import ForgotPasswordScreen from '../screens/ForgotPasswordScreen';
+import CreateAccountScreen from '../screens/CreateAccountScreen';
+import OTPScreen from '../screens/OTPScreen';
+import PasswordResetScreen from '../screens/PasswordResetScreen';
+import InfluencerRegisterationScreen from '../screens/InfluencerRegisterationScreen';
+import { createDrawerNavigator } from '@react-navigation/drawer';
+import CustomText from '../components/CustomText';
 
 
-export const AppNavigation = () => {
+
+// const Stack = createNativeStackNavigator();
+
+// export const AppNavigation = () => {
+//   return (
+//     <Stack.Navigator screenOptions={{ headerShown: false }}>
+//       {/* Auth Stack */}
+//       <Stack.Screen name="OnBoardingScreen" component={OnBoardingScreen} />
+//       <Stack.Screen name="LoginScreen" component={LoginScreen} />
+//       <Stack.Screen name="ForgotPasswordScreen" component={ForgotPasswordScreen} />
+//       <Stack.Screen name="CreateAccountScreen" component={CreateAccountScreen} />
+//       <Stack.Screen name="OTPScreen" component={OTPScreen} />
+//       <Stack.Screen name="PasswordResetScreen" component={PasswordResetScreen} />
+//       <Stack.Screen name="InfluencerRegisterationScreen" component={InfluencerRegisterationScreen} />
+
+//       <Stack.Screen name="BottomTabNavigation" component={BottomTabNavigation} />
+
+//       <Stack.Screen name="ProductDetailScreen" component={ProductDetailScreen} />
+//       <Stack.Screen name="MyCartScreen" component={MyCartScreen} />
+//       <Stack.Screen name="PaymentMethodScreen" component={PaymentMethodScreen} />
+//       <Stack.Screen name="ShamCashScreen" component={ShamCashScreen} />
+//       <Stack.Screen name="CashOnDeliveryScreen" component={CashOnDeliveryScreen} />
+//       <Stack.Screen name="ApplePayScreen" component={ApplePayScreen} />
+//       <Stack.Screen name="CardPaymentScreen" component={CardPaymentScreen} />
+//       <Stack.Screen name="ShamCashPaymentVerification" component={ShamCashPaymentVerification} />
+//       <Stack.Screen name="AddNewCardScreen" component={AddNewCardScreen} />
+//       <Stack.Screen name="MyOrdersScreen" component={MyOrdersScreen} />
+//       <Stack.Screen name="PaymentAddress" component={PaymentAddress} />
+//       <Stack.Screen name="SettingScreen" component={SettingScreen} />
+
+//       <Stack.Screen name="SystemPermission" component={SystemPermission} />
+//       <Stack.Screen name="TermsAndCondition" component={TermsAndCondition} />
+
+//       <Stack.Screen name="AboutApp" component={AboutApp} />
+//       <Stack.Screen name="HelpAndSupport" component={HelpAndSupport} />
+
+//       <Stack.Screen name="ReferalLinkScreen" component={ReferalLinkScreen} />
+//       <Stack.Screen name="EarningHistory" component={EarningHistory} />
+//       <Stack.Screen name="AddNewAddressScreen" component={AddNewAddressScreen} />
+//       <Stack.Screen name="OrderDetailScreen" component={OrderDetailScreen} />
+//       <Stack.Screen name="AddNewDebitCard" component={AddNewDebitCard} />
+
+//       <Stack.Screen name="EditProfileScreen" component={EditProfileScreen} />
+//       <Stack.Screen name="ReelsScreen" component={ReelsScreen} />
+//       <Stack.Screen name="FavoriteScreen" component={FavoriteScreen} />
+
+//     </Stack.Navigator>
+//   )
+// }
+
+
+const CustomDrawer = () => {
   return (
-    <Stack.Navigator screenOptions={{ headerShown: false }}>
-      <Stack.Screen name="BottomTabNavigation" component={BottomTabNavigation} />
-      <Stack.Screen name="ProductDetailScreen" component={ProductDetailScreen} />
-      <Stack.Screen name="MyCartScreen" component={MyCartScreen} />
-      <Stack.Screen name="PaymentMethodScreen" component={PaymentMethodScreen} />
-      <Stack.Screen name="ShamCashScreen" component={ShamCashScreen} />
-      <Stack.Screen name="CashOnDeliveryScreen" component={CashOnDeliveryScreen} />
-      <Stack.Screen name="ApplePayScreen" component={ApplePayScreen} />
-      <Stack.Screen name="CardPaymentScreen" component={CardPaymentScreen} />
-      <Stack.Screen name="ShamCashPaymentVerification" component={ShamCashPaymentVerification} />
-      <Stack.Screen name="AddNewCardScreen" component={AddNewCardScreen} />
-      <Stack.Screen name="MyOrdersScreen" component={MyOrdersScreen} />
-      <Stack.Screen name="PaymentAddress" component={PaymentAddress} />
-      <Stack.Screen name="SettingScreen" component={SettingScreen} />
-
-
-      <Stack.Screen name="SystemPermission" component={SystemPermission} />
-      <Stack.Screen name="TermsAndCondition" component={TermsAndCondition} />
-
-      <Stack.Screen name="AboutApp" component={AboutApp} />
-      <Stack.Screen name="HelpAndSupport" component={HelpAndSupport} />
-
-
-      <Stack.Screen name="ReferalLinkScreen" component={ReferalLinkScreen} />
-      <Stack.Screen name="EarningHistory" component={EarningHistory} />
-      <Stack.Screen name="AddNewAddressScreen" component={AddNewAddressScreen} />
-      <Stack.Screen name="OrderDetailScreen" component={OrderDetailScreen} />
-      <Stack.Screen name="AddNewDebitCard" component={AddNewDebitCard} />
-
-      <Stack.Screen name="EditProfileScreen" component={EditProfileScreen} />
-      <Stack.Screen name="ReelsScreen" component={ReelsScreen} />
-
-    </Stack.Navigator>
+    <TouchableOpacity>
+      <CustomText>sds</CustomText>
+    </TouchableOpacity>
   )
 }
 
+
+const Drawer = createDrawerNavigator();
+
+export const StackNavigation = () => {
+  return (
+    <Drawer.Navigator
+      drawerContent={(props) => <CustomDrawer {...props} />}
+      // screenOptions={{ headerShown: false }}
+    >
+      <Drawer.Screen name="HomeScreen" component={HomeScreen} />
+      <Drawer.Screen name="AccountScreen" component={AccountScreen} />
+    </Drawer.Navigator>
+  )
+}
 
 
 

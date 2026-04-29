@@ -43,7 +43,7 @@ const styles = StyleSheet.create({
         justifyContent: 'center',
         gap: 10,
         backgroundColor: colors.primary,
-        height: 40,
+        height: 45,
         borderRadius: 10,
     },
     marginHorizontal: {

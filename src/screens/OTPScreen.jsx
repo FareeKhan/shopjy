@@ -1,5 +1,5 @@
 import { I18nManager, StyleSheet, Text, TouchableOpacity, View } from 'react-native'
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import CustomScreenView from '../components/CustomScreenView'
 import HeaderBox from '../components/HeaderBox'
 import ShadowWrapper from '../components/ShadowWrapper'
@@ -17,13 +17,26 @@ import Feather from 'react-native-vector-icons/Feather'
 
 const CELL_COUNT = 6;
 
-const OTPScreen = () => {
+const OTPScreen = ({ navigation }) => {
     const [value, setValue] = useState('');
+    const [timer, setTimer] = useState('45');
     const ref = useBlurOnFulfill({ value, cellCount: CELL_COUNT });
     const [props, getCellOnLayoutHandler] = useClearByFocusCell({
         value,
         setValue,
     });
+
+    useEffect(() => {
+        if (timer <= 0) return;
+
+        const interval = setInterval(() => {
+            setTimer(prev => prev - 1);
+        }, 1000);
+
+        return () => clearInterval(interval);
+    }, [timer]);
+
+
 
     return (
         <CustomScreenView>
@@ -65,10 +78,9 @@ const OTPScreen = () => {
 
                 <View style={styles.resendContainer}>
                     <CustomText s>didntRcvCode</CustomText>
-
                     <TouchableOpacity style={styles.resendBtn}>
                         <CustomText medium s style={styles.resendTextColor}>resend</CustomText>
-                        <CustomText translate={false} s medium style={styles.resendTextColor}>(00:45)</CustomText>
+                        <CustomText translate={false} s medium style={styles.resendTextColor}>({timer})</CustomText>
                         <Feather name={'refresh-ccw'} color={colors.secondary} size={17} />
                     </TouchableOpacity>
                 </View>
@@ -77,10 +89,11 @@ const OTPScreen = () => {
                     title={'verifyCode'}
                     style={styles.button}
                     textStyle={styles.buttonText}
+                    onPress={()=>navigation.navigate('PasswordResetScreen')}
                 />
             </ShadowWrapper>
 
-            <TouchableOpacity style={styles.backBtn}>
+            <TouchableOpacity style={styles.backBtn} onPress={() => navigation.goBack()}>
                 <CustomText medium style={styles.backText}>backtoLogin</CustomText>
             </TouchableOpacity>
         </CustomScreenView>

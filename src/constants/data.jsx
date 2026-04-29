@@ -295,15 +295,23 @@ export const referalData = [
 export const orderButton = [
   {
     id: 1,
-    name: "myOrder"
+    name: "myOrder",
+    icon:"package"
   },
   {
     id: 2,
-    name: "paymentAddress"
+    name: "paymentAddress",
+    icon:"speaker"
   },
   {
     id: 3,
-    name: "setting"
+    name: "setting",
+    icon:"settings"
+  },
+  {
+    id: 3,
+    name: "favorite",
+    icon:"heart"
   }
 ]
 
@@ -770,5 +778,23 @@ export const paymentMethodsData = [
     iconLibrary: 'FontAwesome5', // Store as string
     iconBg: '#F3F4F6',
     iconColor: '#000000',
+  },
+];
+
+
+export const storiesData = [
+  {
+    id: 1,
+    userName: 'New Story',
+    mediaUrl: 'https://www.w3schools.com/html/mov_bbb.mp4',
+    type: 'video',
+    isViewed: false,
+  },
+  {
+    id: 2,
+    userName: 'Viewed',
+    mediaUrl: 'https://cdn.shopify.com/s/files/1/0931/2382/files/Products_A2_480x480.gif?v=1718387274',
+    type: 'image',
+    isViewed: true,
   },
 ];

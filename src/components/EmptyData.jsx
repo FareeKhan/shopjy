@@ -5,7 +5,7 @@ import i18next from 'i18next'
 import CustomButton from './CustomButton'
 import { height } from '../constants/data'
 
-const EmptyData = ({ imagePath, title, colorText, subTitle, semiBold, style,button,containerStyle,bold}) => {
+const EmptyData = ({ imagePath, title, colorText, subTitle, semiBold, style,button,containerStyle,bold,onPress}) => {
     return (
         <View style={containerStyle}>
             {/* <Image source={require('../assets/images/emptyCart.png')} /> */}
@@ -34,6 +34,7 @@ const EmptyData = ({ imagePath, title, colorText, subTitle, semiBold, style,butt
                     title={'exploreCategory'}
                     style={{ borderRadius: 50, width: "75%", alignSelf: "center",height:45 ,marginTop:20}}
                     arrow
+                    onPress={onPress}
                 />
             }
         </View>

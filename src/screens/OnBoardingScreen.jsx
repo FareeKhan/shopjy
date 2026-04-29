@@ -12,6 +12,7 @@ import RemoteImage from '../components/RemoteImage'
 import CustomText from '../components/CustomText'
 import CustomButton from '../components/CustomButton'
 import { colors } from '../constants/color';
+import { height } from '../constants/data';
 const { width } = Dimensions.get('window');
 
 const ONBOARDING_DATA = [
@@ -20,7 +21,7 @@ const ONBOARDING_DATA = [
     { id: '3', title: 'Get Started', description: 'Let’s get you started quickly' },
 ];
 
-export default function OnBoardingScreen() {
+export default function OnBoardingScreen({ navigation }) {
     const [activeIndex, setActiveIndex] = useState(0);
 
     const onViewableItemsChanged = useRef(({ viewableItems }: any) => {
@@ -45,8 +46,6 @@ export default function OnBoardingScreen() {
                 showsHorizontalScrollIndicator={false}
                 keyExtractor={(item) => item.id}
                 renderItem={({ item, index }) => (
-
-
                     <View style={styles.itemContainer}>
                         {
                             index == 0 ?
@@ -73,7 +72,9 @@ export default function OnBoardingScreen() {
 
                                         <CustomButton
                                             title={'startNow'}
-                                            style={{ width: "100%" }}
+                                            style={{ width: "70%", height: 50, borderRadius: 50 }}
+                                            arrow
+                                            onPress={() => navigation.navigate('LoginScreen')}
 
                                         />
                                     </View>
@@ -137,10 +138,10 @@ const styles = StyleSheet.create({
     },
 
     dot: {
-        width: 5,
-        height: 5,
+        width: 7,
+        height: 7,
         borderRadius: 50,
-        backgroundColor: colors.gray5,
+        backgroundColor: colors.gray,
         marginHorizontal: 3,
     },
 

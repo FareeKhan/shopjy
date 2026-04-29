@@ -115,6 +115,7 @@ const CustomInput = ({ label, disabled, onPress, steric, eye, mt, rightIcon, loc
                                 placeholder={t(placeholder)}
                                 placeholderTextColor={colors.gray1}
                                 value={value}
+                                
                                 onChangeText={onChangeText}
                                 style={[{ fontSize: 15, width: "90%", zIndex: -999 }, inputStyle]}
                                 {...props}

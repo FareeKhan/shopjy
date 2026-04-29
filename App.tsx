@@ -34,7 +34,7 @@ import ApplePayScreen from './src/screens/ApplePayScreen'
 import AddNewCardScreen from './src/screens/AddNewCardScreen'
 import OrderDetailScreen from './src/screens/OrderDetailScreen'
 import ReelsScreen from './src/screens/ReelsScreen'
-import { AppNavigation } from './src/navigation/AppNavigation'
+import { StackNavigation } from './src/navigation/AppNavigation'
 import { NavigationContainer } from '@react-navigation/native'
 import { Provider } from 'react-redux'
 import { store } from './src/redux/store'
@@ -47,45 +47,45 @@ const App = () => {
     // <OnBoardingScreen />
     <Provider store={store}>
 
-        <NavigationContainer>
-          {/* <HomeScreen /> */}
-          {/* <SearchScreen /> */}
-          {/* <MyCartScreen /> */}
-          {/* <FavoriteScreen /> */}
-          {/* <FavoriteScreen /> */}
-          {/* <ProductScreen /> */}
-          {/* <AccountScreen /> */}
-          {/* <ReferalLinkScreen /> */}
-          {/* <EarningHistory /> */}
-          {/* <MyOrdersScreen /> */}
-          {/* <PaymentAddress /> */}
-          {/* <SettingScreen /> */}
-          {/* <SystemPermission /> */}
-          {/* <TermsAndCondition /> */}
-          {/* <AboutApp /> */}
-          {/* <HelpAndSupport /> */}
-          {/* <EditProfileScreen /> */}
-          {/* <AddNewAddressScreen /> */}
-          {/* <LoginScreen /> */}
-          {/* <CreateAccountScreen /> */}
-          {/* <ForgotPasswordScreen /> */}
-          {/* <OTPScreen /> */}
-          {/* <PasswordResetScreen /> */}
-          {/* <InfluencerRegisterationScreen /> */}
-          {/* <ConfirmationScreen /> */}
-          {/* <PaymentMethodScreen /> */}
-          {/* <ShamCashScreen /> */}
-          {/* <ShamCashPaymentVerification /> */}
-          {/* <CashOnDeliveryScreen /> */}
-          {/* <CardPaymentScreen /> */}
-          {/* <ApplePayScreen /> */}
-          {/* <AddNewCardScreen /> */}
-          {/* <OrderDetailScreen /> */}
-          {/* <AppNavigation /> */}
-          <ReelsScreen />
-                <FlashMessage position="top" />
+      <NavigationContainer>
+        {/* <HomeScreen /> */}
+        {/* <SearchScreen /> */}
+        {/* <MyCartScreen /> */}
+        {/* <FavoriteScreen /> */}
+        {/* <FavoriteScreen /> */}
+        {/* <ProductScreen /> */}
+        {/* <AccountScreen /> */}
+        {/* <ReferalLinkScreen /> */}
+        {/* <EarningHistory /> */}
+        {/* <MyOrdersScreen /> */}
+        {/* <PaymentAddress /> */}
+        {/* <SettingScreen /> */}
+        {/* <SystemPermission /> */}
+        {/* <TermsAndCondition /> */}
+        {/* <AboutApp /> */}
+        {/* <HelpAndSupport /> */}
+        {/* <EditProfileScreen /> */}
+        {/* <AddNewAddressScreen /> */}
+        {/* <LoginScreen /> */}
+        {/* <CreateAccountScreen /> */}
+        {/* <ForgotPasswordScreen /> */}
+        {/* <OTPScreen /> */}
+        {/* <PasswordResetScreen /> */}
+        {/* <InfluencerRegisterationScreen /> */}
+        {/* <ConfirmationScreen /> */}
+        {/* <PaymentMethodScreen /> */}
+        {/* <ShamCashScreen /> */}
+        {/* <ShamCashPaymentVerification /> */}
+        {/* <CashOnDeliveryScreen /> */}
+        {/* <CardPaymentScreen /> */}
+        {/* <ApplePayScreen /> */}
+        {/* <AddNewCardScreen /> */}
+        {/* <OrderDetailScreen /> */}
+        <StackNavigation />
+        {/* <ReelsScreen /> */}
+        <FlashMessage position="top" />
 
-        </NavigationContainer>
+      </NavigationContainer>
     </Provider>
 
   )
