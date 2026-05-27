@@ -1,7 +1,6 @@
-import { StyleSheet, Switch, Text, TouchableOpacity, View } from 'react-native'
+import { I18nManager, StyleSheet, Switch,  TouchableOpacity, View } from 'react-native'
 import React from 'react'
 import { colors } from '../constants/color'
-import EvilIcons from 'react-native-vector-icons/EvilIcons'
 import Entypo from 'react-native-vector-icons/Entypo'
 import CustomText from './CustomText'
 
@@ -24,7 +23,7 @@ const SwitchWithText = ({ setIsEnabled, isEnabled, switchTitle, mb, icon, arrow,
                 </View>
                 {
                     arrow ?
-                        <Entypo name={'chevron-thin-right'} size={14} style={{ marginLeft: 8 }} />
+                        <Entypo name={I18nManager.isRTL ? 'chevron-thin-left':'chevron-thin-right'} size={14} style={{ marginLeft: 8 }} />
                         :
                         <Switch
                             trackColor={{ false: colors.gray24, true: colors.gray2 }}

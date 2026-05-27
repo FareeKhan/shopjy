@@ -8,6 +8,7 @@ import Ionicons from 'react-native-vector-icons/Ionicons'
 import Octicons from 'react-native-vector-icons/Octicons'
 import FontAwesome from 'react-native-vector-icons/FontAwesome'
 import { useNavigation } from '@react-navigation/native'
+import { fonts } from '../constants/fonts'
 
 
 const CustomInput = ({ label, disabled, onPress, steric, eye, mt, rightIcon, location, heart, building, mail, phone, info, user, borderInput, onChangeText, value, placeholder, searchIcon, micIcon, inputStyle, style, tag, inputContainer, ...props }) => {
@@ -115,9 +116,8 @@ const CustomInput = ({ label, disabled, onPress, steric, eye, mt, rightIcon, loc
                                 placeholder={t(placeholder)}
                                 placeholderTextColor={colors.gray1}
                                 value={value}
-                                
                                 onChangeText={onChangeText}
-                                style={[{ fontSize: 15, width: "90%", zIndex: -999 }, inputStyle]}
+                                style={[{ fontSize: 15, width: "90%", zIndex: -999, fontFamily: fonts.regular }, inputStyle]}
                                 {...props}
                             />
 

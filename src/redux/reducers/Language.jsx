@@ -7,7 +7,9 @@ const Language = createSlice({
     },
     reducers: {
         languageSelection: (state, action) => {
-            state.currency = action.payload
+            state.language = action.payload
+            console.log('---->>',action.payload)
+
         }
     }
 })

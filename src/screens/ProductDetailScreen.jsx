@@ -20,9 +20,9 @@ import CustomButton from '../components/CustomButton'
 import { useDispatch } from 'react-redux'
 import { productToCart } from '../redux/reducers/CartProduct'
 
-const ProductDetailScreen = ({navigation, route }) => {
+const ProductDetailScreen = ({ navigation, route }) => {
     const { productData } = route?.params || ''
-        const dispatch = useDispatch()
+    const dispatch = useDispatch()
 
     const filterImages = kitchenProducts?.map((item) => item?.image)
     const similarProduct = kitchenProducts?.filter((item) => item?.id != productData?.id)
@@ -32,7 +32,7 @@ const ProductDetailScreen = ({navigation, route }) => {
     const [counter, setCounter] = useState(1)
 
     const handleCart = () => {
-        const { id, title, image, price, discountPrice, usdEquivalent,description} = productData
+        const { id, title, image, price, discountPrice, usdEquivalent, description } = productData
         dispatch(productToCart({
             id,
             title,

@@ -1811,6 +1811,8 @@ PODS:
     - ReactCommon/turbomodule/core
     - SocketRocket
     - Yoga
+  - react-native-restart (0.0.27):
+    - React-Core
   - react-native-safe-area-context (5.7.0):
     - boost
     - DoubleConversion
@@ -2944,6 +2946,7 @@ DEPENDENCIES:
   - React-microtasksnativemodule (from `../node_modules/react-native/ReactCommon/react/nativemodule/microtasks`)
   - react-native-document-picker (from `../node_modules/react-native-document-picker`)
   - react-native-maps (from `../node_modules/react-native-maps`)
+  - react-native-restart (from `../node_modules/react-native-restart`)
   - react-native-safe-area-context (from `../node_modules/react-native-safe-area-context`)
   - react-native-video (from `../node_modules/react-native-video`)
   - React-NativeModulesApple (from `../node_modules/react-native/ReactCommon/react/nativemodule/core/platform/ios`)
@@ -3088,6 +3091,8 @@ EXTERNAL SOURCES:
     :path: "../node_modules/react-native-document-picker"
   react-native-maps:
     :path: "../node_modules/react-native-maps"
+  react-native-restart:
+    :path: "../node_modules/react-native-restart"
   react-native-safe-area-context:
     :path: "../node_modules/react-native-safe-area-context"
   react-native-video:
@@ -3220,6 +3225,7 @@ SPEC CHECKSUMS:
   React-microtasksnativemodule: 8ff9cb220a8efa625b5885996bd69e69db9edf02
   react-native-document-picker: 9d0f7bd58047d7a5406adea274e315da2c65838d
   react-native-maps: 1da341774b6d3ae5bd6aa87241b6d6bfd6fc7248
+  react-native-restart: 0bc732f4461709022a742bb29bcccf6bbc5b4863
   react-native-safe-area-context: 1792c367881ef3be64cc01df775c19c6d217a015
   react-native-video: bb6191df723ea5d57fdd4c0f9db84a636f80d88d
   React-NativeModulesApple: 37c08c3c54db55854de816b0df0f3683832be35a
@@ -3267,6 +3273,6 @@ SPEC CHECKSUMS:
   TOCropViewController: 797deaf39c90e6e9ddd848d88817f6b9a8a09888
   Yoga: a742cc68e8366fcfc681808162492bc0aa7a9498
 
-PODFILE CHECKSUM: b0dad94cb3fe02f01c5634b5445bf5ff173c2d4c
+PODFILE CHECKSUM: 94b23c48282c0ced85ff7582952b4e0da7b327d5
 
-COCOAPODS: 1.16.2
+COCOAPODS: 1.15.2

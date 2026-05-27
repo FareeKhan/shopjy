@@ -8,7 +8,7 @@ import FontAwesome from 'react-native-vector-icons/FontAwesome'
 import Feather from 'react-native-vector-icons/Feather'
 import CustomButton from '../components/CustomButton'
 import TitleViewAll from '../components/TitleViewAll'
-import { dashboardData, height, orderButton, referalData } from '../constants/data'
+import { dashboardData,  orderButton, referalData } from '../constants/data'
 import BorderLine from '../components/BorderLine'
 import Ionicons from 'react-native-vector-icons/Ionicons'
 import MaterialIcons from 'react-native-vector-icons/MaterialIcons'
@@ -212,7 +212,7 @@ const styles = StyleSheet.create({
         borderWidth: 1,
     },
     row: {
-        flexDirection: 'row',
+        flexDirection: I18nManager.isRTL ? "row-reverse" : 'row',
         alignItems: "center",
         gap: 7
     },

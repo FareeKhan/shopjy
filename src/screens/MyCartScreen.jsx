@@ -1,11 +1,11 @@
-import { Image, StyleSheet, Text, View } from 'react-native'
+import { StyleSheet, View } from 'react-native'
 import React, { useState } from 'react'
 import CustomScreenView from '../components/CustomScreenView'
 import HeaderBox from '../components/HeaderBox'
 import CustomText from '../components/CustomText'
 import CartData from '../components/CartData'
 import { colors } from '../constants/color'
-import { checkoutSummary, height, kitchenProducts, width } from '../constants/data'
+import {  kitchenProducts,  } from '../constants/data'
 import TitleViewAll from '../components/TitleViewAll'
 import RecentlyViewed from '../components/RecentlyViewed'
 import CustomInput from '../components/CustomInput'
@@ -13,10 +13,8 @@ import CustomButton from '../components/CustomButton'
 import LabelValue from '../components/LabelValue'
 import { fonts } from '../constants/fonts'
 import BorderLine from '../components/BorderLine'
-import TitleWithChangeColor from '../components/TitleWithChangeColor'
-import EmptyData from '../components/EmptyData'
+
 import { useSelector } from 'react-redux'
-import DollarText from '../components/DollarText'
 import { dollarSum, subTotalCalculation } from '../constants/helper'
 import { useNavigation } from '@react-navigation/native'
 import { showMessage } from 'react-native-flash-message'
@@ -45,7 +43,7 @@ const MyCartScreen = () => {
 
     })
   }
-console.log('cartDatacartData',cartData)
+  console.log('cartDatacartData', cartData)
 
   return (
     <View style={{ flex: 1 }} >
@@ -78,74 +76,66 @@ console.log('cartDatacartData',cartData)
       </CustomScreenView>
 
 
-
-
       {
         isCheckDataInCart &&
         <>
           <BorderLine style={{ height: 0.8, }} />
+            <View style={styles.container}>
+              <View style={styles.rowTop}>
+                <CustomInput
+                  placeholder={'promoCode'}
+                  style={styles.input}
+                  borderInput
+                  inputContainer={styles.inputContainer}
+                  value={promoCode}
+                  onChangeText={setPromoCode}
+                />
+                <CustomButton
+                  title={'apply'}
+                  style={styles.applyButton}
+                  textStyle={styles.applyText}
+                  onPress={handlePromoCode}
+                />
+              </View>
 
-          <View style={styles.container}>
-            <View style={styles.rowTop}>
-              <CustomInput
-                placeholder={'promoCode'}
-                style={styles.input}
-                borderInput
-                inputContainer={styles.inputContainer}
-                value={promoCode}
-                onChangeText={setPromoCode}
+              <LabelValue
+                label={'subTotal'}
+                value={subTotalCalculation(cartData)}
               />
-              <CustomButton
-                title={'apply'}
-                style={styles.applyButton}
-                textStyle={styles.applyText}
-                onPress={handlePromoCode}
+              <LabelValue
+                label={'shipping'}
+                value={'Free'}
+                percentage
               />
+
+              <BorderLine centerLine style={styles.borderLine} />
+
+              <LabelValue
+                label={'total'}
+                value={subTotalCalculation(cartData)}
+                black
+                style={styles.totalText}
+                usdPrice={dollarSum(cartData)}
+                usdRight
+              />
+
+              <View style={styles.rowBottom}>
+                <CustomButton
+                  title={'payNow'}
+                  style={styles.bottomButton}
+                  textStyle={styles.bottomText}
+                  onPress={() => navigation.navigate('PaymentMethodScreen')}
+                />
+
+                <CustomButton
+                  title={'emptyState'}
+                  style={styles.bottomButton}
+                  textStyle={styles.bottomText}
+                />
+              </View>
             </View>
-
-            <LabelValue
-              label={'subTotal'}
-              value={subTotalCalculation(cartData)}
-            />
-            <LabelValue
-              label={'shipping'}
-              value={'Free'}
-              percentage
-            />
-
-            <BorderLine centerLine style={styles.borderLine} />
-
-            <LabelValue
-              label={'total'}
-              value={subTotalCalculation(cartData)}
-              black
-              style={styles.totalText}
-              usdPrice={dollarSum(cartData)}
-              usdRight
-            />
-
-            <View style={styles.rowBottom}>
-              <CustomButton
-                title={'payNow'}
-                style={styles.bottomButton}
-                textStyle={styles.bottomText}
-                onPress={() => navigation.navigate('PaymentMethodScreen')}
-              />
-
-              <CustomButton
-                title={'emptyState'}
-                style={styles.bottomButton}
-                textStyle={styles.bottomText}
-              />
-            </View>
-          </View>
-
         </>
       }
-
-
-
-
     </View>
   )
 }

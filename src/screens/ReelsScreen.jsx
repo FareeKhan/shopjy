@@ -78,7 +78,6 @@
 
 import { Dimensions, FlatList, StyleSheet, Text, TouchableOpacity, View } from 'react-native'
 import React, { useState } from 'react'
-import CustomScreenView from '../components/CustomScreenView'
 import Video from 'react-native-video';
 import CustomText from '../components/CustomText';
 import { colors } from '../constants/color';
@@ -91,7 +90,6 @@ import { productToCart } from '../redux/reducers/CartProduct';
 import { useDispatch } from 'react-redux';
 import { useIsFocused, useNavigation } from '@react-navigation/native';
 import PriceWithUsdValue from '../components/PriceWithUsdValue';
-import { width } from '../constants/data';
 
 const { height } = Dimensions.get('screen')
 

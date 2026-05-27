@@ -81,7 +81,6 @@
   "conversion":"Conversion",
   "rate":"Rate",
 
-
   "availableBlnc":"Available Balance",
   "paid":"Paid",
   "Pending":"Pending",
@@ -93,7 +92,6 @@
   "myOrders":"My Orders",
   "choiceStart":"Your next choices start from",
   "proceedEasily":"Add what you like and proceed easily",
-
 
   "reOrder":"Reorder",
   "review":"Review",
@@ -108,9 +106,6 @@
   "delete":"Delete",
   "addAddress":"Add New Address",
 
-
-
-
   "notification":"Notifications",
   "pushNotification":"Push Notifications",
   "rcvViaMail":"Receive offers via email",
@@ -123,7 +118,6 @@
   "helpSupport":"Help & Support",
   "version":"Version",
 
-
   "location":"Location",
   "accurateAddress":"To accurately determine the delivery address",
   "camera":"Camera",
@@ -132,13 +126,10 @@
   "savePhoto":"To save photos and files locally",
   "modifyTime":"You can modify these permissions at any time from the system settings",
 
-
   "contactOption":"Contact Options",
   "contactEmail":"Contact Via Email",
   "rateApp":"Rate the App",
   "rateAppStore":"Rate us on AppStore",
-
-
 
   "contactForm":"Contact Information",
   "personalInfo":"Personal Information",
@@ -151,14 +142,12 @@
   "writeMsg":"Write your message",
   "sendMsg":"Send Message",
 
-
   "firstName":"First Name",
   "lastName":"Last Name",
   "phoneNumber":"Phone Number",
   "saveChanges":"Save Changes",
   "addNewAddress":"Add New Address",
   "addAddresss":"Add Address",
-
 
   "streetName":"Street Name",
   "addStreet":"Add Street Name",
@@ -173,8 +162,6 @@
   "home":"Home",
   "office":"Office",
 
-
-
   "welcomeBack":"Welcome Back",
   "loginContinue":"Login to Continue",
   "password":"Password",
@@ -184,7 +171,6 @@
   "or":"Or",
   "dontAccount":"Don't have an account?",
   "registerNow":"Register Now",
-
 
   "createAccount":"Create New Account",
   "regNewAccount":"Register a new account to continue",
@@ -197,14 +183,11 @@
   "sendResetLink":"Send Resent Link",
   "backtoLogin":"Back to Login",
 
-
   "enterCode":"Enter Verification Code",
   "verificationCode":"We send a verification code to",
   "didntRcvCode":"Didn't Receive the code?",
   "resend":"Resend",
   "verifyCode":"Verify Code",
-
-
 
   "newPassword":"New Password",
   "strongPassword":"Choose a strong password to protect your account",
@@ -246,8 +229,6 @@
   "emailNextStep":"✓ You will receive an email with the next steps",
   "uponApproval":"✓ Upon approval, you will receive your unique referral code",
 
-
-
   "selectPaymentMethod":"Select Payment Method",
   "totalAmount":"Total Amount",
   "shamCash":"Sham Cash (QR)",
@@ -261,9 +242,6 @@
   "proceedPayment":"Proceed to Payment",
   "back":"Back",
 
-
-
-
   "completePayment":"Complete Payment",
   "scanQrSham":"Scan the QR code to pay via Sham Cash",
   "orderNumber":"Order Number",
@@ -272,8 +250,6 @@
   "paymentReference":"Payment Reference",
   "referncePaymentNotes":"Include this reference in the payment notes.",
   "haveCompletePayment":"I have completed the payment",
-
-
 
   "paymentVerification":"Payment Verification",
   "transactionId":"Transacation ID",
@@ -287,19 +263,16 @@
   "chooseFile":"Choose File",
   "enterTransacationId":"Enter transaction ID from Sham Cash",
 
-
   "impNote":"Important Note: ",
   "delIncludeCashonDel":"The 50,000 SYP delivery fee includes the Cash on Delivery service. You can cancel the order for free before it is shipped.",
   "cashPaymentInst":"Cash Payment Instruction",
   "confirmOrder":"Confirm order",
-
 
   "orderValue":"Order Value",
   "cardNo":"Card Number",
   "addNewCard":"Add Card Number",
   "informationProtected":"Your information is protected by 256-bit SSL encryption",
   "acceptedcard":"Accepted Cards",
-
 
   "completeScure":"Completely Secure: ",
   "applePayProtected":"Your card details are protected by Apple Pay and will not be shared with the store",
@@ -344,14 +317,27 @@
   "chooseStrongPass":"Choose a strong password to protect your account",
   "confirm":"Confirm",
 
+  "cart":"Cart",
+  "View Profile":"View Profile",
+  "View Influencer Profile":"View Influencer Profile",
+  "English":"English",
+  "Arabic":"Arabic",
+  "aboutUs":"About Us",
+  "contactUs":"Contact Us",
+
+
+
+  "Language":"Language",
+  "Home":"Home",
+  "Kitchenware":"Kitchenware",
+  "Electronics":"Electronics",
+  "Furniture":"Furniture",
 
 
 
 
-
-
-
-
-
-
+  "Total Earnings":"Total Earnings",
+  "This Month":"This Month",
+  "Referrals":"Referrals",
+  "Orders":"Orders",
 }

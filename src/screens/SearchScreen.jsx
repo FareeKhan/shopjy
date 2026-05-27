@@ -13,7 +13,7 @@ const SearchScreen = () => {
 
     const [search, setSearch] = useState('')
 
-    const renderItem = ({ item, index }) => {
+    const renderItem = ({ item}) => {
         return (
             <TouchableOpacity onPress={() => setSearch(item)} style={styles.searchItem}>
                 <CustomText>{item}</CustomText>

@@ -22,7 +22,7 @@ const CategoriesSection = ({ setSelectedCategory, selectedCategory }) => {
                         style={styles.image}
                     />
                 </View>
-                <CustomText translate={false} style={{ textAlign: 'center' }}>
+                <CustomText style={{ textAlign: 'center' }}>
                     {item?.englishTitle}
                 </CustomText>
             </TouchableOpacity>

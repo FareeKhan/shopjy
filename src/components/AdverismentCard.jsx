@@ -1,4 +1,4 @@
-import { StyleSheet, Text, TouchableOpacity, View } from 'react-native'
+import { I18nManager, StyleSheet,  TouchableOpacity, View } from 'react-native'
 import React from 'react'
 import CustomText from './CustomText'
 import Ionicons from 'react-native-vector-icons/Ionicons'
@@ -15,10 +15,9 @@ const AdverismentCard = ({ headTitle, discount, subTitle }) => {
                 <CustomText>{subTitle}</CustomText>
             </View>
 
-           
 
             <TouchableOpacity style={{ width: 46, height: 46, backgroundColor: colors.black, zIndex: 999, borderRadius: 50, alignItems: "center", justifyContent: "center" }}>
-                <Ionicons name={'arrow-forward'} size={25} color={colors.white} />
+                <Ionicons name={I18nManager.isRTL ? 'arrow-back' : 'arrow-forward'} size={25} color={colors.white} />
             </TouchableOpacity>
 
 

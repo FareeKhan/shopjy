@@ -1,4 +1,4 @@
-import { I18nManager, StyleSheet, Text, TouchableOpacity, View } from 'react-native'
+import {  StyleSheet, View } from 'react-native'
 import React, { useEffect, useState } from 'react'
 import CustomScreenView from '../components/CustomScreenView'
 import HeaderBox from '../components/HeaderBox'

@@ -45,7 +45,7 @@ const LoginScreen = ({ navigation }) => {
 
                 <CustomButton
                     title={'login'}
-                    onPress={() => navigation.navigate('BottomTabNavigation')}
+                    onPress={() => navigation.navigate('DrawerNavigation')}
                 />
 
                 <View style={styles.dividerRow}>

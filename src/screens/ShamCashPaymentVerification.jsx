@@ -1,7 +1,7 @@
 
 
 import React, { useState } from 'react';
-import { StyleSheet, Text, View, TouchableOpacity, ScrollView, TextInput } from 'react-native';
+import { StyleSheet, Text, View, TouchableOpacity, } from 'react-native';
 import CustomScreenView from '../components/CustomScreenView';
 import { colors } from '../constants/color';
 import ShadowWrapper from '../components/ShadowWrapper';

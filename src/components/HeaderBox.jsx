@@ -31,7 +31,7 @@ const HeaderBox = ({ title, logo, bell, cart, share, threeLines, backPress, isBa
 
             {
                 threeLines &&
-                <TouchableOpacity>
+                <TouchableOpacity onPress={()=> navigation.openDrawer()}>
                     <Ionicons name={'menu-outline'} size={30} color={colors.black} />
                 </TouchableOpacity>
             }

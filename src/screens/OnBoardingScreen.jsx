@@ -8,11 +8,9 @@ import {
     Image
 } from 'react-native';
 
-import RemoteImage from '../components/RemoteImage'
 import CustomText from '../components/CustomText'
 import CustomButton from '../components/CustomButton'
 import { colors } from '../constants/color';
-import { height } from '../constants/data';
 const { width } = Dimensions.get('window');
 
 const ONBOARDING_DATA = [

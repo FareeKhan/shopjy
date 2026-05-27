@@ -1,15 +1,12 @@
 import React from 'react';
-import { StyleSheet, View, TouchableOpacity, Dimensions } from 'react-native';
-import MapView, { Marker, Polyline } from 'react-native-maps';
+import { StyleSheet, Dimensions } from 'react-native';
 import CustomScreenView from '../components/CustomScreenView';
 import TrackingOrderMap from '../components/TrackingOrderMap';
 import OrderDetail from '../components/OrderDetail';
-import ShadowWrapper from '../components/ShadowWrapper';
-import CustomText from '../components/CustomText';
+
 import HeaderBox from '../components/HeaderBox';
 import { colors } from '../constants/color';
-import MaterialIcons from 'react-native-vector-icons/MaterialIcons';
-import Ionicons from 'react-native-vector-icons/Ionicons';
+
 
 const { width, height } = Dimensions.get('window');
 
